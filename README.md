@@ -55,7 +55,7 @@ go install github.com/JoaoGSP/listserial@latest
 ### Standard Output
 
 ```
-Portas seriais disponíveis:
+Available serial ports:
  - /dev/ttyUSB0
  - /dev/ttyACM0
 ```
